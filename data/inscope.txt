@@ -1050,8 +1050,6 @@ sip.*.twilio.com
 *.prd.mobilevikings.be
 *.monzo.com
 *.prod-ffs.io
-*.ninjakiwi.me
-*.nkstatic.com
 *.brightstaffing.be
 *.infino.be
 *.parentia.be
@@ -5441,16 +5439,6 @@ liquidfiles.nexuzhealth.com
 idp-url.nexuzhealth.be
 idp-contact.nexuzhealth.be
 media.nexuzhealth.be
-analytics.ninjakiwi.com
-api.ninjakiwi.com
-guts.ninjakiwi.com
-battles.tv
-data.ninjakiwi.com
-ninja.kiwi
-alerts.ninjakiwi.com
-boomer2.ninjakiwi.com
-ct.ninjakiwi.com
-mynk-dash.ninjakiwi.com
 associatie.kuleuven.be
 webwsp.aps.kuleuven.be
 auth2.pdq.com
@@ -5570,7 +5558,6 @@ sbb.ch
 elvetino.ch
 sbbcargo.com
 transsicura.ch
-cz.skodaauto.myskoda
 socialdeal.nl
 spontaan.nl
 app.nl.socialdeal
@@ -5937,6 +5924,9 @@ api.pub1.infomaniak.cloud
 api.pub2.infomaniak.cloud
 s3.gva2.infomaniak.cloud
 s3.gva1.infomaniak.cloud
+yeswehack.staging.komoju.com
+doc.komoju.com
+multipay.staging.komoju-dev.com
 louisvuitton.com
 api.paymaya.com
 pg.paymaya.com
