@@ -621,6 +621,7 @@ g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
+*.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
 *.virtualworld-portal.buhlergroup.com
@@ -651,7 +652,6 @@ g.*.slackhq.com
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
-*.cineramabios.nl
 *.lxc.liferay.com
 *.monzo.me
 *.nexuzhealth.pro
@@ -685,6 +685,7 @@ g.*.slackhq.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
+*.uphodl.com
 *.zabka-snrs.zabka.pl
 *.intigriti.io
 *.intigriti.net
@@ -937,6 +938,9 @@ blog-parceiros.ifood.com.br
 gogbackend.com
 godsunchained.com
 ropsten.imx.community
+powerpak.com
+medjobnetwork.com
+checkout.webmd.com
 irobot.com
 irobot.ca
 irobot.at
@@ -1084,6 +1088,7 @@ trust.octopus.com
 i.octopus.com
 ir.octopus.com
 shop.octopus.com
+portal.octopus.com
 personal.trexcloud.com
 1.oktapreview.com
 2.oktapreview.com
@@ -1397,6 +1402,7 @@ develop-app.ynab.com
 learn.ynab.com
 support.zendesk.com
 zendesk.com
+eid-service.de
 bundesdruckerei.de
 youniqx.com
 community.smartsheet.com
@@ -1450,6 +1456,8 @@ tena.com.sg
 tena.ph
 ai-answers.alpha.canada.ca
 ai-answers.cdssandbox.xyz
+app.login-connexion.canada.ca
+app.migration.login-connexion.canada.ca
 auth.login-connexion.canada.ca
 blawx.cdssandbox.xyz
 feedback-collection.cdssandbox.xyz
@@ -3639,15 +3647,6 @@ mail.gamma.be
 mail.gamma.nl
 mail.karwei.nl
 trismegistos.org
-dev.kinepolis.com
-helpdesk.landmarkcinemas.com
-jobs.kinepolis.com
-l.kinepolis.com
-openx.kinepolis.com
-shop.kinepolis.be
-shop.kinepolis.es
-shop.kinepolis.fr
-shop.kinepolis.lu
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
@@ -3679,8 +3678,6 @@ media.portofantwerpbruges.com
 register.portofantwerp.com
 register.portofantwerpbruges.com
 oursustainableport.com
-developer.posti.com
-posti.fi
 pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net
@@ -3710,6 +3707,19 @@ elect.tweakers.net
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
+api.uphold.com
+wallet.uphold.com
+api.topperpay.com
+app.topperpay.com
+graphql.topperpay.com
+api.enterprise.uphold.com
+cms.optimuscards.com
+status.uphold.com
+uphodl.com
+support.topperpay.com
+support-staging.topperpay.com
+support.uphold.com
+support-sandbox.uphold.com
 cds.vrt.radio
 innovatie.vrt.be
 vtmgo.be
@@ -3851,6 +3861,7 @@ tseflowscape.telenor.se
 merchportal.telenor.se
 villafiber.telenor.se
 careers.telenor.se
+play-stb.ownit.se
 vdp.telenor.se
 tc.ownit.se
 butik.vimla.se

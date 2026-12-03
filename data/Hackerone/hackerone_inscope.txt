@@ -1,4 +1,8 @@
 github.com
+pid-provider.bundesdruckerei.de
+pidp-tsl.pid-provider.bundesdruckerei.de
+pidp-tsl.preprod.pid-provider.bundesdruckerei.de
+preprod.pid-provider.bundesdruckerei.de
 wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com
 *.wolt.com
 wolt.com
