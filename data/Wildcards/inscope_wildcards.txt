@@ -1090,6 +1090,7 @@ sip.*.twilio.com
 *.superdrug.com
 *.savers.co.uk
 *.theperfumeshop.com
+*.telegraph.co.uk
 *.toasttab.com
 *.xtrachef.com
 *.getsling.com

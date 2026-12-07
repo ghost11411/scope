@@ -1090,6 +1090,7 @@ sip.*.twilio.com
 *.superdrug.com
 *.savers.co.uk
 *.theperfumeshop.com
+*.telegraph.co.uk
 *.toasttab.com
 *.xtrachef.com
 *.getsling.com
@@ -5511,6 +5512,10 @@ idp-contact.nexuzhealth.be
 media.nexuzhealth.be
 associatie.kuleuven.be
 webwsp.aps.kuleuven.be
+auth2.pdq.com
+library.pdq.com
+portal.pdq.com
+app.pdq.com
 hstconboarding.peoplecert.org
 atv.peoplecert.org
 selt.languagecert.org
@@ -5616,6 +5621,8 @@ media.theperfumeshop.com
 campaign.theperfumeshop.com
 campaigns.theperfumeshop.com
 ecom-data.theperfumeshop.com
+telegraphmediagroup.com
+secure.telegraph.co.uk
 cas.tomorrowland.com
 belgium.tomorrowland.com
 brasil.tomorrowland.com
