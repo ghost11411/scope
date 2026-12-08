@@ -229,8 +229,6 @@ portal.exoscale.com
 *.internal.exoscale.ch
 exoscale.com
 community.exoscale.com
-service.fing.com
-app.fing.com
 over.fluvius.be
 fluvius.be
 *.gulp.ch

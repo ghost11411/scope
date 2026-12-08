@@ -247,6 +247,7 @@ rooms.docusign.com
 accounts.britishairways.com
 holiday.britishairways.com
 regionstest.com
+regionssecuremail.regions.com
 *.partners.wavelo.com
 *.tucows.com
 partners.wavelo.com
@@ -398,6 +399,13 @@ dev.stats.2kleague.nba.com
 events.bal.nba.com
 evergent.com
 games.nbaacademy.nba.com
+identity-dev.nba.com
+identity-ng.nba.com
+identity-ping.nba.com
+identity-qa.nba.com
+identity-uat.nba.com
+identity.nba.com
+identity.wnba.com
 jr.nba.com
 leaguepass.wnba.com
 login-sandbox.nba.com
@@ -1265,6 +1273,14 @@ sr-staging-1.com
 *.chealth.io
 *.currenthealth.com
 *.snap40.com
+api.lemlist.com
+api.taplio.com
+api.tweethunter.io
+lemwarm.com
+taplio.com
+tweethunter.io
+lemcal.com
+lemlist.com
 *.atp-exodus.com
 atp-exodus.com
 *.grateful.me
