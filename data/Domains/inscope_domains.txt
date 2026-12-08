@@ -1067,6 +1067,7 @@ wyze.com
 staging-app.bany.dev
 staging-api.bany.dev
 ynab.com
+eudi-hub.gov.de
 pid-provider.bundesdruckerei.de
 pidp-tsl.pid-provider.bundesdruckerei.de
 pidp-tsl.preprod.pid-provider.bundesdruckerei.de
@@ -2343,7 +2344,6 @@ feedback.mongodb.com
 charts.mongodb.com
 account.mongodb.com
 cloud.mongodb.com
-plugins.jetbrains.com
 marketplace.visualstudio.com
 mongodb.mongodb
 voyageai.com
@@ -2950,8 +2950,9 @@ mercadolibre.com.py
 mercadolibre.com.sv
 mercadolivre.com
 mercadopago.com.ec
-urbanclap.com
 urbancompany.com
+partner.urbancompany.com
+urbanclap.com
 ablink.info.remitly.com
 access-sandbox.remitly.com
 access.remitly.com
@@ -4314,6 +4315,17 @@ liquidfiles.nexuzhealth.com
 idp-url.nexuzhealth.be
 idp-contact.nexuzhealth.be
 media.nexuzhealth.be
+analytics.ninjakiwi.com
+api.ninjakiwi.com
+guts.ninjakiwi.com
+battles.tv
+data.ninjakiwi.com
+ninja.kiwi
+ninjakiwi.com
+alerts.ninjakiwi.com
+boomer2.ninjakiwi.com
+ct.ninjakiwi.com
+mynk-dash.ninjakiwi.com
 associatie.kuleuven.be
 webwsp.aps.kuleuven.be
 auth2.pdq.com

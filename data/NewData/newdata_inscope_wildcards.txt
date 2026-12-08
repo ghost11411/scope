@@ -1,1 +1,2 @@
-*.telegraph.co.uk
+*.ninjakiwi.me
+*.nkstatic.com
