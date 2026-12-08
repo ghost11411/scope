@@ -619,6 +619,10 @@ g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
+*.allegro.cz
+*.allegro.pl
+*.allegro.sk
+*.allegrogroup.com
 *.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
@@ -2752,6 +2756,7 @@ blog.urbancompany.com
 blog.urbanclap.com
 sherlock.urbanclap.com
 sherlock.urbancompany.com
+event-api.urbanclap.com
 ops.urbanclap.com
 ops.urbancompany.com
 configs.urbanclap.com
@@ -3349,6 +3354,7 @@ ams.merchandise.booking.com
 awscpasslab.booking.com
 business.booking.com
 cpass.booking.com
+cruises.booking.com
 desk-demo-api.fareharbor.engineering
 desk-demo.fareharbor.engineering
 fareharbor.com
@@ -3644,11 +3650,6 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
-rancher.ninjakiwi.com
-rancher.ninjakiwi.me
-store.ninjakiwi.com
-support.ninjakiwi.com
-icarusadmin.ninjakiwi.com
 a.simplemdm.com
 personio.de
 personio.slack.com
