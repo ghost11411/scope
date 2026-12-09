@@ -38,6 +38,9 @@
 *.chmfin.com
 *.chimebank.com
 *.saltlabs.com
+*.meraki.com
+*.ikarem.io
+*.network-auth.com
 *.wien.gv.at
 *.magwien.gv.at
 *.gesundheitsverbund.at
@@ -1037,10 +1040,6 @@ sip.*.twilio.com
 *.marionnaud.cz
 *.marionnaud.ro
 *.marionnaud.sk
-*.mas.mobilevikings.be
-*.mobilevikings.be
-*.prd-pub.mobilevikings.be
-*.prd.mobilevikings.be
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de

@@ -15,6 +15,8 @@
 *.test.taxify.eu
 *.freshdesk.com
 *.bullish.com
+*.cisco.com
+*.workflows.meraki.com
 *buddybot.lab.epam.com
 *.buddybot.lab.epam.com
 *.db.fivetran.com
@@ -853,6 +855,13 @@ simnext.bullish-test.com
 cwingsfe.mafrservices.com
 chime.financial
 chimescholars.org
+merakipartners.com
+developers.meraki.com
+smhelp.meraki.com
+community.meraki.com
+community-staging.meraki.com
+meraki.cisco.com
+documentation.meraki.com
 data.wien.gv.at
 geschichtewiki.wien.gv.at
 bi.bildung-wien.gv.at
