@@ -85,17 +85,12 @@ royalarena.dk
 *.andurildev.au
 *.andurildev.com
 anduril.com
-sip.*.twilio.com
 1console.twilio.com
 accounts.twilio.com
 api.authy.com
-api.segment.io
-segment.com
 api.segmentapis.com
 api.sendgrid.com
 api.stytch.com
-api.twilio.com
-app.segment.com
 app.sendgrid.com
 assistants.twilio.com
 blog.twilio.com
@@ -135,7 +130,6 @@ sendgrid.com
 serverless.twilio.com
 signup.sendgrid.com
 smtp.sendgrid.net
-*.twilio.com
 studio.twilio.com
 sync.twilio.com
 taskrouter.twilio.com
@@ -961,6 +955,7 @@ visa.co.nz
 currencycloud.com
 myvisacardportal.com
 visa.com.az
+visa.com.au
 visa.com.ua
 indiairf.visaonline.com
 lac-visa-payments-day.visa.com
@@ -980,7 +975,6 @@ vasdemos.visa.com
 vgov.catalogue.digitalcontrolroom.com
 virpcm.visaonline.com
 visa.co.za
-visa.com.au
 visa.com.jm
 visa.com.mx
 visa.com.ru
@@ -1124,6 +1118,7 @@ rsolution.be
 rijksregister-nummer-generator.rsolution
 *.napoleondice.be
 *.napoleongames.be
+*.napoleongames.ro
 *.napoleonsports.be
 *.super.xyz
 *.superbet.com
