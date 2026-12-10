@@ -85,12 +85,16 @@ royalarena.dk
 *.andurildev.au
 *.andurildev.com
 anduril.com
+sip.*.twilio.com
 1console.twilio.com
 accounts.twilio.com
 api.authy.com
+api.segment.io
 api.segmentapis.com
 api.sendgrid.com
 api.stytch.com
+api.twilio.com
+app.segment.com
 app.sendgrid.com
 assistants.twilio.com
 blog.twilio.com
@@ -130,6 +134,7 @@ sendgrid.com
 serverless.twilio.com
 signup.sendgrid.com
 smtp.sendgrid.net
+*.twilio.com
 studio.twilio.com
 sync.twilio.com
 taskrouter.twilio.com
@@ -1369,6 +1374,10 @@ hollisterco.com
 odk.otherside.xyz
 *.yuga.com
 *.yugalabs.io
+assets.mudwater.bayc.com
+etherscan.io
+mudwater.bayc.com
+mudwater.game
 app.moderntreasury.com
 cdn.moderntreasury.com
 notion.so
@@ -1413,7 +1422,6 @@ auth.ripio.com
 app.ripio.com
 basescan.org
 bridge.ripio.com
-etherscan.io
 kyc.ripio.com
 platform.ripio.com
 worldscan.org
