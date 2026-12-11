@@ -2949,9 +2949,6 @@ shop.kinepolis.lu
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
-lsagentrelay.lansweeper.com
-careers.lansweeper.com
-lansweeper.com
 libelle.nl
 actie.libelle.nl
 login.liferay.com
@@ -2961,7 +2958,11 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
-a.simplemdm.com
+rancher.ninjakiwi.com
+rancher.ninjakiwi.me
+store.ninjakiwi.com
+support.ninjakiwi.com
+icarusadmin.ninjakiwi.com
 personio.de
 personio.slack.com
 statuspage.personio.de
@@ -2983,10 +2984,6 @@ pen-app.entrili.com
 exams.ripe.net
 labs.ripe.net
 ripe.net
-grizzlyforce.com
-apps.randstad.in
-cz.randstad.com
-workplace.randstad.in
 assets.rivian.com
 careers.rivian.com
 cloud.e.rivian.com
@@ -2996,9 +2993,9 @@ internalshop.rivian.com
 media.rivian.com
 stories.rivian.com
 view.e.rivian.com
-api.danalock.com
-dev.api.danalock.com
 simscale.com
+careers.sqills.com
+welcome.sqills.com
 f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no
 kvadrat.no
 viavika.no
@@ -3140,6 +3137,7 @@ od-xx.infomaniak.ch
 drive.infomaniak.com
 s3.pub
 acronis.infomaniak.com
+projeqtor.infomaniak.com
 paymaya.com
 api.moneyboxapp.com
 otto.de

@@ -965,7 +965,6 @@ sip.*.twilio.com
 *.techbook.de
 *.travelbook.de
 *.wissen-sie-mehr.de
-*.bmc.nl
 *.ticketing.cm.com
 *.backend-capital.com
 *.capital.com
@@ -1055,6 +1054,8 @@ sip.*.twilio.com
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
+*.ninjakiwi.me
+*.nkstatic.com
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de
@@ -1099,6 +1100,8 @@ sip.*.twilio.com
 *.vintia.com
 *.wecosystem.com
 *.app.spacelift.dev
+*.sqills.com
+*.sqills.team
 *.superdrug.com
 *.savers.co.uk
 *.theperfumeshop.com
