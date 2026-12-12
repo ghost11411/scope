@@ -656,7 +656,6 @@ g.*.slackhq.com
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
-*.cineramabios.nl
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
@@ -2143,6 +2142,7 @@ static.tenable.com
 suggestions.tenable.com
 university.tenable.com
 tenable.com
+sellingpilot.com
 community.fastly.com
 connect.fastly.com
 collateral.krisp.ai
@@ -3624,8 +3624,6 @@ changelog.exoscale.com
 exoscalestatus.com
 academy.exoscale.com
 jobs.exoscale.com
-gulp.ch
-gulp.de
 hotelservice.hrs.com
 jobs.hrs.com
 hrs.com
@@ -3661,15 +3659,6 @@ mail.gamma.be
 mail.gamma.nl
 mail.karwei.nl
 trismegistos.org
-dev.kinepolis.com
-helpdesk.landmarkcinemas.com
-jobs.kinepolis.com
-l.kinepolis.com
-openx.kinepolis.com
-shop.kinepolis.be
-shop.kinepolis.es
-shop.kinepolis.fr
-shop.kinepolis.lu
 careers.kiwa.com
 qr.kiwa.com
 kiwa.com
@@ -3682,11 +3671,6 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
-rancher.ninjakiwi.com
-rancher.ninjakiwi.me
-store.ninjakiwi.com
-support.ninjakiwi.com
-icarusadmin.ninjakiwi.com
 personio.de
 personio.slack.com
 statuspage.personio.de
