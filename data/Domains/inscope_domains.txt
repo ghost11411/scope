@@ -4058,8 +4058,6 @@ exact.com
 portal.exoscale.com
 exoscale.com
 community.exoscale.com
-service.fing.com
-app.fing.com
 over.fluvius.be
 fluvius.be
 hln.be

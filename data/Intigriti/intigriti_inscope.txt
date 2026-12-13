@@ -4,6 +4,9 @@ app.aikido.dev
 myaccount.ad.nl
 ad.nl
 *.ad.nl
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.attentia.be
 newsos.com
 politico.eu
@@ -225,8 +228,6 @@ portal.exoscale.com
 *.internal.exoscale.ch
 exoscale.com
 community.exoscale.com
-service.fing.com
-app.fing.com
 over.fluvius.be
 fluvius.be
 hln.be
