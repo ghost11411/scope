@@ -15,8 +15,6 @@
 *.test.taxify.eu
 *.freshdesk.com
 *.bullish.com
-*.cisco.com
-*.workflows.meraki.com
 *buddybot.lab.epam.com
 *.buddybot.lab.epam.com
 *.db.fivetran.com
@@ -137,8 +135,6 @@ awverify.*.mortgagechoice.com
 *.mobile.uscc.com
 *.moengage.com
 *.engage.tesla.com
-*.myfourchette.com
-*.lafourchette.rest
 argocd.*.uidapi.com
 *.skilljarapp.com
 *.smartling.com
@@ -451,7 +447,6 @@ bus.*.indrive.com
 *.wlnp.att.com
 *.workdayinfortraining.att.com
 *tworks-att.com
-*solidus.io
 *.citymapper.com
 *.drivewithvia.com
 *.criticalstack.com
@@ -619,6 +614,10 @@ g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
+*.allegro.cz
+*.allegro.pl
+*.allegro.sk
+*.allegrogroup.com
 *.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
@@ -643,6 +642,10 @@ g.*.slackhq.com
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
+*.pdq.com
+*.pdq.tools
+*.simplemdm.com
+*.smartdeploy.com
 *.circula.com
 *.cpa.iqoption.com
 *.brightplus.be

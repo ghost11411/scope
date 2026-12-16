@@ -134,13 +134,6 @@ simnext.bullish-test.com
 cwingsfe.mafrservices.com
 chime.financial
 chimescholars.org
-merakipartners.com
-developers.meraki.com
-smhelp.meraki.com
-community.meraki.com
-community-staging.meraki.com
-meraki.cisco.com
-documentation.meraki.com
 data.wien.gv.at
 geschichtewiki.wien.gv.at
 bi.bildung-wien.gv.at
@@ -605,12 +598,6 @@ shop.eu.teslamotors.com
 service.tesla.com
 service.tesla.cn
 maxwell.com
-myfourchette.com
-website.theforkmanager.com
-login.theforkmanager.com
-developer.thefork.io
-module.thefork.com
-lafourchette.com
 investors.thetradedesk.com
 ask.thetradedesk.com
 thetradedeskedgeacademy.com
@@ -1096,7 +1083,6 @@ audiblehub.com
 newsletters.audible.com
 omtrdc.net
 audiblecareers.com
-partners.vectra.ai
 staging.travix.com
 stg.travix.com
 dev.travix.com
@@ -2889,6 +2875,7 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
+a.simplemdm.com
 personio.de
 personio.slack.com
 statuspage.personio.de
@@ -2944,14 +2931,6 @@ support.truelayer.com
 status.truelayer.com
 truelayer.zendesk.com
 elect.tweakers.net
-boekentoy.uzleuven.be
-uz-laboboeken.web.app
-laboboeken.uzleuven.be
-boekentoy.firebaseio.com
-uz-laboboeken.firebaseio.com
-jobs.uzleuven.be
-uzleuven.atlassian.net
-vacatures.uzleuven.be
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
@@ -2980,6 +2959,7 @@ repository.vlerick.com
 spoc.myshopify.com
 vlerick.myshopify.com
 webform.vlerick.com
+marketing.nitropack.io
 getflywheel.com
 zabka-snrs.zabka.pl
 foodziki.zabka.pl
