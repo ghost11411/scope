@@ -362,7 +362,6 @@ bus.*.indrive.com
 *.fiserv.com
 *.who.int
 *.getbouncer.com
-*.freshworks.com
 *.grindrads.com
 *.intomore.com
 *.browser.cloud.com
@@ -644,6 +643,7 @@ g.*.slackhq.com
 *.swop.com
 *.configuratoren.nl
 *.zoofy.nl
+*.cineramabios.nl
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
@@ -675,7 +675,6 @@ booking.*.sqills.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
-*.uphodl.com
 *.zabka-snrs.zabka.pl
 *.intigriti.io
 *.intigriti.net
