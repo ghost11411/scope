@@ -526,8 +526,6 @@ lululemon.co.kr
 lululemon.co.nz
 lululemon.co.uk
 crateandbarrel.me
-api-prod.thatconceptstore.com
-thatconceptstore.com
 cb2.ae
 allsaints.me
 lululemon.me
@@ -576,7 +574,6 @@ consumer.finicityreports.com
 pioneer.truata.com
 matlab.mathworks.com
 mattermost.com
-*.cloud.mattermost.com
 mgm.mo
 *.mgm.mo
 booking.mgm.mo
@@ -1309,7 +1306,6 @@ qnrs.vintedgo.com
 aim-marketplace.vinted.com
 *.integrations.vintedgo.com
 gemstash-integrations.vintedgo.com
-*.volkswagen.de
 vwfs.de
 vwfs.com
 vwfs.pl

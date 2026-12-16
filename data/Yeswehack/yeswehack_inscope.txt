@@ -82,9 +82,9 @@ corp.polymoon.it
 networkguard.com
 expressvpn.com
 github.com
-ezviz.com
 api.ezvizlife.com
 open.ys7.com
+ezviz.com
 *.ezviz.com
 *.ys7.com
 *.ezvizlife.com

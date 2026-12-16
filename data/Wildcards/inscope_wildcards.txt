@@ -146,7 +146,6 @@ casino.*.betmgm.com
 *.playlist.link
 *.mylink.page
 *.lululemon.com
-*.cloud.mattermost.com
 *.mgm.mo
 *.booking.mgm.mo
 *.jobs.mgm.mo
@@ -283,7 +282,6 @@ casino.*.betmgm.com
 *.viatorinc.com
 *.viator.com
 *.integrations.vintedgo.com
-*.volkswagen.de
 *.transferwise.com
 *.wise.com
 *.wise-sandbox.com
@@ -937,9 +935,6 @@ sip.*.twilio.com
 *.hackerone-ext-content.com
 *.hackerone-user-content.com
 *.ad.nl
-*.allegro.cz.allegrosandbox.pl
-*.allegro.pl.allegrosandbox.pl
-*.allegro.sk.allegrosandbox.pl
 *.attentia.be
 *.asadcdn.com
 *.hey.bild.de
@@ -999,14 +994,6 @@ sip.*.twilio.com
 *exoscale.com
 *.exo.io
 *.internal.exoscale.ch
-*.data.api.platform.here.com
-*.metrics.platform.here.com
-*.platform.here.com
-*.router.hereapi.com
-*.subp-router.hereapi.com
-*.hereapi.com
-*.scbe.api.here.com
-*.here.com
 *.hln.be
 *.parool.nl
 *.humo.be
@@ -1132,7 +1119,9 @@ sip.*.twilio.com
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
+*.truelayer.cloud
 *.truelayer.com
+*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net
@@ -1142,6 +1131,8 @@ sip.*.twilio.com
 *.tweakimg.net
 *.kwsdose.be
 *.playuzleuven.be
+*.topperpay.com
+*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.watsons.com.hk
