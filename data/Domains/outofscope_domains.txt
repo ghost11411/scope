@@ -200,7 +200,6 @@ api.clayton.io
 carrinho.hostgator.com.br
 academy.hostgator.com
 hostgator.com.br
-myprotein.com.tr
 backend.ibotta.com
 ir.ibotta.com
 trust.ibotta.com
@@ -1960,8 +1959,6 @@ thinkmoney-idcheck.capitalone.co.uk
 travel-qa.capitalone.com
 travel.capitalone.com
 very-idcheck.capitalone.co.uk
-memorable.io
-reddit.secure.force.com
 api.zmsp
 ccpa.zellepay.com
 demo.earlywarning.com
@@ -2868,11 +2865,6 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
-rancher.ninjakiwi.com
-rancher.ninjakiwi.me
-store.ninjakiwi.com
-support.ninjakiwi.com
-icarusadmin.ninjakiwi.com
 a.simplemdm.com
 personio.de
 personio.slack.com
@@ -2902,6 +2894,7 @@ demovehicles.rivian.com
 feedback.rivian.com
 internalshop.rivian.com
 media.rivian.com
+offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
 simscale.com
