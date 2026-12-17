@@ -1042,6 +1042,8 @@ sip.*.twilio.com
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
+*.ninjakiwi.me
+*.nkstatic.com
 *.minggo.io
 *.brightstaffing.be
 *.infino.be
@@ -1128,12 +1130,6 @@ sip.*.twilio.com
 *.uphold.com
 *.vtm.be
 *.vtmgo.be
-*.deliciousbrains.com
-*.localwp.com
-*.nitropack.io
-*.studiopress.com
-*.wpengine.io
-*.wpesvc.net
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw

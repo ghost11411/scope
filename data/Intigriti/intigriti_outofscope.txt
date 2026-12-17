@@ -109,6 +109,11 @@ nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
 *.nexuzhealth.pro
+rancher.ninjakiwi.com
+rancher.ninjakiwi.me
+store.ninjakiwi.com
+support.ninjakiwi.com
+icarusadmin.ninjakiwi.com
 *.vectus.in
 a.simplemdm.com
 *.pdq.com
@@ -167,8 +172,6 @@ media.rivian.com
 stories.rivian.com
 view.e.rivian.com
 *.event.sbb.ch
-api.danalock.com
-dev.api.danalock.com
 simscale.com
 *.red.sqills.team
 booking.*.cloud.sqills
@@ -216,7 +219,6 @@ repository.vlerick.com
 spoc.myshopify.com
 vlerick.myshopify.com
 webform.vlerick.com
-marketing.nitropack.io
 getflywheel.com
 wpengine.com
 *.zabka-snrs.zabka.pl
