@@ -443,7 +443,6 @@ sip.*.twilio.com
 *.mgbcareconnect.org
 *.northwellprimarycarenow.com
 *.novanthealthvirtualprimarycare.org
-*.pennmedicine.connect-visit.com
 *.primarycareondemand.mayoclinic.org
 *.uvahealthpcod.org
 *.khealth.com
@@ -1009,16 +1008,6 @@ sip.*.twilio.com
 *.werkenbijgamma.be
 *.werkenbijkarwei.nl
 *.latchapp.com
-*.klubcinema.fr
-*.megatix.be
-*.kinepolis.be
-*.kinepolis.ch
-*.kinepolis.com
-*.kinepolis.fr
-*.kinepolis.lu
-*.kinepolis.nl
-*.landmarkcinemas.com
-*.mjrtheatres.com
 *.kruidvatkids.nl
 *.kruidvat.nl
 *.kruidvat.be
@@ -1123,8 +1112,6 @@ sip.*.twilio.com
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.topperpay.com
-*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.watsons.com.hk

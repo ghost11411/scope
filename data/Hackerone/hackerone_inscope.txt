@@ -1650,13 +1650,10 @@ whatnot.com
 *.mgbcareconnect.org
 *.northwellprimarycarenow.com
 *.novanthealthvirtualprimarycare.org
-*.pennmedicine.connect-visit.com
 *.primarycareondemand.mayoclinic.org
 *.uvahealthpcod.org
 *.khealth.com
 org.hartfordhealthcare.hhc
-patientgpt.pennmedicine.k-test.connect-visit.com
-pennmedicine.k-test.connect-visit.com
 api.smtp2go.com
 apidoc.smtp2go.com
 app.smtp2go.com
