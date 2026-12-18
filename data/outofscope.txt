@@ -358,6 +358,7 @@ bus.*.indrive.com
 *.fiserv.com
 *.who.int
 *.getbouncer.com
+*.link.co
 *.grindrads.com
 *.intomore.com
 *.browser.cloud.com
@@ -619,6 +620,7 @@ g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
+*.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
 *.virtualworld-portal.buhlergroup.com
@@ -2324,6 +2326,8 @@ help.hypr.com
 partners.hypr.com
 support.hypr.com
 covid19app.who.int
+app.link.com
+app.onelink.com
 corda.net
 r3.com
 community.doppler.com
@@ -3615,8 +3619,6 @@ media.rivian.com
 offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
-api.danalock.com
-dev.api.danalock.com
 simscale.com
 careers.sqills.com
 welcome.sqills.com
@@ -3628,14 +3630,6 @@ trouw.nl
 abonnement.trouw.nl
 actie.trouw.nl
 elect.tweakers.net
-boekentoy.uzleuven.be
-uz-laboboeken.web.app
-laboboeken.uzleuven.be
-boekentoy.firebaseio.com
-uz-laboboeken.firebaseio.com
-jobs.uzleuven.be
-uzleuven.atlassian.net
-vacatures.uzleuven.be
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
@@ -3664,7 +3658,6 @@ repository.vlerick.com
 spoc.myshopify.com
 vlerick.myshopify.com
 webform.vlerick.com
-marketing.nitropack.io
 getflywheel.com
 zabka-snrs.zabka.pl
 foodziki.zabka.pl
