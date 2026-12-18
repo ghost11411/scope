@@ -400,6 +400,7 @@ bus.*.indrive.com
 *.bussalesret.att.com
 *.ccltraining.att.com
 *.cctrng.att.com
+*.centurylink.com
 *.comtrain.directv.com
 *.consumercares.att.com
 *.coretechtraining.att.com
@@ -415,6 +416,7 @@ bus.*.indrive.com
 *.leadershiphub.att.com
 *.learning.directv.com
 *.learningconnection.att.com
+*.lumen.com
 *.mdp.att.com
 *.mobilityranfo.att.com
 *.oml.att.com
@@ -912,6 +914,7 @@ api.clayton.io
 carrinho.hostgator.com.br
 academy.hostgator.com
 hostgator.com.br
+myprotein.com.tr
 backend.ibotta.com
 ir.ibotta.com
 trust.ibotta.com
@@ -2649,9 +2652,11 @@ attdashboard.wireless.att.com
 attpurchasing.com
 attsuppliers.com
 authkeysmx01.att.com.mx
+centurylink.com
 accesspro.att.com
 dna-uat.az.cloud.att.com
 clec.att.com
+lumen.com
 prod-taxexempt.att.com
 rcloud.social
 thedirectvmarketingzone.com

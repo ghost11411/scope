@@ -1,2 +1,6 @@
-*.ninjakiwi.me
-*.nkstatic.com
+*.cultbeauty.co.uk
+*.lookfantastic.com
+*.myprotein.com
+*.myvitamins.com
+*.arrowfilms.com
+*.mankind.co.uk
