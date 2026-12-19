@@ -181,12 +181,6 @@ icht.etsysecure.com
 55degrees-apps.net
 gslink.financialforce.com
 apuat-aaa.fisglobal.com
-testing-datalake.fivetran.com
-shop.fivetran.com
-status.fivetran.com
-support.fivetran.com
-community-stage.fivetran.com
-trust.fivetran.com
 training.flourish.studio
 api.gearset.com
 app.gearset.com

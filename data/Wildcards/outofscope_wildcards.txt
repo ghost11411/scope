@@ -17,7 +17,6 @@
 *.bullish.com
 *buddybot.lab.epam.com
 *.buddybot.lab.epam.com
-*.db.fivetran.com
 *.hostgator.com.br
 *.hostgator.mx
 *dev.ibotta.com
